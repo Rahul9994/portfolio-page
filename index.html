@@ -6,14 +6,14 @@
   <title>Rahul Penugonda — AI Engineer & Builder</title>
   <meta name="description" content="Rahul Penugonda — B.Tech Artificial Intelligence student at Amrita Vishwa Vidyapeetham building intelligent, secure and scalable systems across AI/ML, computer vision, cybersecurity and embedded hardware." />
   <meta name="author" content="Rahul Penugonda" />
-  <meta name="theme-color" content="#05060f" />
+  <meta name="theme-color" content="#0a171b" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Rahul Penugonda — AI Engineer & Builder" />
-  <meta property="og:description" content="AI · Computer Vision · Cybersecurity · Embedded Systems. Projects, certifications and more." />
+  <meta property="og:description" content="AI, computer vision, cybersecurity and embedded systems. Projects, certifications and more." />
   <meta property="og:image" content="https://rahul9994.github.io/portfolio-page/assets/img/og.jpg" />
   <meta property="og:url" content="https://rahul9994.github.io/portfolio-page/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='.5' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%23f472b6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2305060f'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,Arial' font-weight='900' font-size='28' fill='url(%23g)'%3ERP%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A171B'/%3E%3Cpath d='M10 22V10h12M42 10h12v12M54 42v12H42M22 54H10V42' fill='none' stroke='%23F4B352' stroke-width='4'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Archivo,Arial' font-weight='800' font-size='24' fill='%23EAF1EF'%3ERP%3C/text%3E%3C/svg%3E" />
 
   <!-- Apply saved / system theme before paint to avoid a flash -->
   <script>
@@ -23,355 +23,232 @@
         if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
         document.documentElement.setAttribute("data-theme", t);
       } catch (e) {}
-      // Phones / low-power devices get a lighter rendering path (no live blur,
-      // fewer repainting animations, native scrolling). ?perf=full forces the full one.
+      // Phones / low-power devices get a lighter rendering path (fewer points,
+      // native scrolling). ?perf=full forces the full one.
       var q = location.search.match(/perf=(lite|full)/);
       var lite = q ? q[1] === "lite" :
         matchMedia("(pointer: coarse)").matches ||
         (navigator.hardwareConcurrency || 8) <= 4 ||
         (navigator.deviceMemory || 8) <= 4;
       document.documentElement.setAttribute("data-perf", lite ? "lite" : "full");
+      // Whatever happens to the scripts, never leave the page behind the opening
+      setTimeout(function () { document.body.classList.remove("is-booting", "is-landing"); }, 13000);
     })();
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/img/profile.webp" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <noscript><style>#boot { display: none !important; } .is-booting { overflow: auto !important; } .is-booting .nav, .is-booting .hero-title, .is-booting [data-enter], .is-booting .portrait > * { opacity: 1 !important; clip-path: none !important; transform: none !important; }</style></noscript>
 </head>
 
 <body class="is-booting">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ===================== BOOT SCREEN ===================== -->
-  <div id="boot" role="status" aria-live="polite" aria-label="Loading portfolio">
-    <div class="boot-scan"></div>
-    <div class="boot-core">
-      <div class="boot-emblem">
-        <svg class="boot-ring" viewBox="0 0 200 200" aria-hidden="true">
-          <defs>
-            <linearGradient id="bootGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#22d3ee" />
-              <stop offset=".5" stop-color="#8b5cf6" />
-              <stop offset="1" stop-color="#f472b6" />
-            </linearGradient>
-          </defs>
-          <circle class="ring-track" cx="100" cy="100" r="90" />
-          <circle class="ring-progress" cx="100" cy="100" r="90" />
-          <circle class="ring-ticks" cx="100" cy="100" r="78" />
-        </svg>
-        <svg class="boot-mono" viewBox="0 0 120 80" aria-hidden="true">
-          <path d="M14 66V14h20c12 0 19 6 19 16s-7 16-19 16H14m20 0 20 20" />
-          <path d="M68 66V14h20c12 0 19 6 19 16s-7 16-19 16H68" />
-        </svg>
-      </div>
-      <div class="boot-name" data-scramble="RAHUL PENUGONDA">RAHUL PENUGONDA</div>
-      <div class="boot-log" aria-hidden="true"></div>
-      <div class="boot-bar"><span></span></div>
-      <div class="boot-meta"><span class="boot-pct">000</span><span>%</span><span class="boot-sep">//</span><span class="boot-status">INITIALIZING</span></div>
-    </div>
-    <button class="boot-skip" type="button">Skip intro <kbd>Esc</kbd></button>
-    <div class="boot-curtain top"></div>
-    <div class="boot-curtain bottom"></div>
+  <!-- ===================== OPENING (assets/js/motion.js) ===================== -->
+  <div id="boot">
+    <canvas aria-hidden="true"></canvas>
+    <div class="boot-name" aria-hidden="true"><span>Rahul</span><span>Penugonda</span></div>
+    <button class="boot-skip" type="button" hidden>Skip intro</button>
   </div>
 
-  <!-- ===================== BACKGROUND ===================== -->
-  <div class="bg" aria-hidden="true">
-    <canvas id="aurora"></canvas>
-    <canvas id="stars"></canvas>
-    <div class="bg-grid"></div>
-    <div class="bg-noise"></div>
-    <div class="bg-vignette"></div>
-  </div>
-
-
-  <div class="cursor-ring" aria-hidden="true"></div>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <!-- ===================== NAV ===================== -->
   <header class="nav" id="nav">
-    <a href="#home" class="nav-logo" aria-label="Back to top">
-      <span class="logo-mark">RP</span>
-      <span class="logo-text">Rahul<b>.</b></span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#journey">Journey</a>
-      <a href="#projects">Projects</a>
-      <a href="#repos">Repos</a>
-      <a href="#skills">Skills</a>
-      <a href="#certificates">Certificates</a>
-      <a href="#contact">Contact</a>
-      <span class="nav-indicator" aria-hidden="true"></span>
-    </nav>
-    <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
-        <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
-        <svg class="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
-      </button>
-      <a class="btn btn-sm btn-glow nav-cta" href="#contact">Let's talk</a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
-        <span></span><span></span>
-      </button>
+    <div class="container nav-inner">
+      <a href="#home" class="nav-logo" aria-label="Rahul Penugonda, back to top">Rahul Penugonda</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#journey">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#repos">Repositories</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+        </button>
+        <a class="btn btn-sm btn-primary nav-cta" href="#contact">Contact</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <nav aria-label="Mobile">
-      <a href="#about"><i>01</i>About</a>
-      <a href="#journey"><i>02</i>Journey</a>
-      <a href="#projects"><i>03</i>Projects</a>
-      <a href="#repos"><i>04</i>Repos</a>
-      <a href="#skills"><i>05</i>Skills</a>
-      <a href="#certificates"><i>06</i>Certificates</a>
-      <a href="#contact"><i>07</i>Contact</a>
+      <a href="#about">About</a>
+      <a href="#journey">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#repos">Repositories</a>
+      <a href="#skills">Skills</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
     </nav>
     <div class="mobile-social" data-social></div>
   </div>
 
-  <!-- Desktop social rail -->
-  <aside class="social-rail" aria-label="Social links">
-    <div data-social></div>
-    <span class="rail-line"></span>
-  </aside>
-  <aside class="email-rail" aria-hidden="true">
-    <a href="mailto:rockz0551@gmail.com" tabindex="-1">rockz0551@gmail.com</a>
-    <span class="rail-line"></span>
-  </aside>
-
   <main id="main">
     <!-- ===================== HERO ===================== -->
     <section class="hero" id="home">
+      <canvas class="hero-terrain" aria-hidden="true"></canvas>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="hero-eyebrow" data-hero="1">
-            <span class="pulse-dot"></span>
-            B.Tech Artificial Intelligence · Amrita Vishwa Vidyapeetham
+          <h1 class="hero-title"><span>Rahul</span> <span>Penugonda</span></h1>
+          <p class="hero-role" data-enter="1">
+            <span class="sr-only">I build intelligent vision systems, LLM-powered web apps, robots, secure cloud software and embedded IoT security rigs.</span>
+            <span aria-hidden="true">I build</span> <span class="rotator" id="rotator" aria-hidden="true"></span>
           </p>
-          <h1 class="hero-title" aria-label="Rahul Penugonda">
-            <span class="line"><span class="word" data-hero="2">Rahul</span></span>
-            <span class="line"><span class="word grad-text" data-hero="3">Penugonda</span></span>
-          </h1>
-          <p class="hero-role" data-hero="4">
-            I build <span class="rotator" id="rotator" aria-live="polite"></span><span class="caret" aria-hidden="true"></span>
+          <p class="hero-lede" data-enter="2">
+            B.Tech Artificial Intelligence student at Amrita Vishwa Vidyapeetham, on a mission to build
+            <strong>intelligent, secure and scalable systems</strong>: CNNs flying on drones, ESP32 security rigs
+            and LLM-powered web apps used in production.
           </p>
-          <p class="hero-lede" data-hero="5">
-            An AI student on a mission to build <strong>intelligent, secure and scalable systems</strong> —
-            from CNNs flying on drones and ESP32 security rigs to LLM-powered web apps used in production.
-          </p>
-          <div class="hero-ctas" data-hero="6">
-            <a href="#projects" class="btn btn-glow magnetic">
-              <span>Explore my work</span>
-              <svg viewBox="0 0 24 24" class="ic"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a href="#contact" class="btn btn-ghost magnetic"><span>Get in touch</span></a>
-            <div class="hero-icons">
-              <a class="icon-btn magnetic" href="https://github.com/Rahul9994" target="_blank" rel="noopener" aria-label="GitHub" data-icon="github"></a>
-              <a class="icon-btn magnetic" href="https://www.linkedin.com/in/rahul-penugonda-86638137a/" target="_blank" rel="noopener" aria-label="LinkedIn" data-icon="linkedin"></a>
-            </div>
+          <div class="hero-ctas" data-enter="3">
+            <a href="#projects" class="btn btn-primary">See my projects</a>
+            <a href="#contact" class="btn btn-quiet">Get in touch</a>
+            <div class="hero-icons" data-social></div>
           </div>
-          <dl class="hero-stats" data-hero="7">
-            <div><dt><span data-count="8.74" data-decimals="2">0</span></dt><dd>CGPA</dd></div>
-            <div><dt><span data-count="40" id="repoCount">0</span></dt><dd>Public repos</dd></div>
-            <div><dt><span data-count="26" id="certStat">0</span>+</dt><dd>Certifications</dd></div>
-            <div><dt><span data-count="450">0</span>+</dt><dd>DSA problems</dd></div>
+          <dl class="hero-stats" data-enter="4">
+            <div><dt>CGPA</dt><dd>8.74</dd></div>
+            <div><dt>Public repositories</dt><dd data-repo-count>40</dd></div>
+            <div><dt>Certificates</dt><dd id="certStat">26</dd></div>
+            <div><dt>DSA problems solved</dt><dd>450+</dd></div>
           </dl>
         </div>
 
-        <div class="hero-visual" data-hero="3">
-          <div class="portrait" id="portrait">
-            <div class="portrait-glow"></div>
-            <div class="orbit orbit-1"><span></span></div>
-            <!-- Saturn-style ring: back half sits behind the photo, front half in front -->
-            <svg class="ring ring-back" viewBox="0 0 100 100" aria-hidden="true">
-              <defs><linearGradient id="ringGradB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--c1)"/><stop offset=".5" style="stop-color:var(--c2)"/><stop offset="1" style="stop-color:var(--c3)"/></linearGradient></defs>
-              <g class="ring-tilt"><path class="ring-glow" /><path class="ring-line" stroke="url(#ringGradB)" /></g>
-            </svg>
-            <div class="portrait-frame">
-              <img src="assets/img/profile.webp" alt="Rahul Penugonda" width="800" height="800" fetchpriority="high" />
-              <div class="portrait-scan"></div>
-            </div>
-            <svg class="ring ring-front" viewBox="0 0 100 100" aria-hidden="true">
-              <defs><linearGradient id="ringGradF" x1="1" y1="0" x2="0" y2="0"><stop offset="0" style="stop-color:var(--c3)"/><stop offset=".5" style="stop-color:var(--c2)"/><stop offset="1" style="stop-color:var(--c1)"/></linearGradient></defs>
-              <g class="ring-tilt"><path class="ring-glow" /><path class="ring-line" stroke="url(#ringGradF)" /></g>
-            </svg>
-            <div class="orbiter" data-orbiter="0" aria-hidden="true"></div>
-            <div class="orbiter" data-orbiter="1" aria-hidden="true"></div>
-            <span class="satellite" aria-hidden="true"></span>
-            <span class="satellite s2" aria-hidden="true"></span>
-            <span class="satellite s3" aria-hidden="true"></span>
+        <figure class="portrait" id="portrait">
+          <div class="portrait-photo">
+            <img src="assets/img/profile.webp" alt="Rahul Penugonda leaning on the counter of a graphics card store" width="800" height="800" fetchpriority="high" />
           </div>
-        </div>
+          <span class="portrait-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <figcaption class="focus" id="focus" aria-hidden="true"></figcaption>
+        </figure>
       </div>
-      <a href="#about" class="scroll-cue" aria-label="Scroll to About">
-        <span class="mouse"><span></span></span>
-        <small>Scroll</small>
-      </a>
     </section>
 
-    <!-- Marquee -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track" id="marqueeA"></div>
-      <div class="marquee-track reverse" id="marqueeB"></div>
-    </div>
-
-    <!-- ===================== TITLE SEQUENCE (scroll-scrubbed motion graphic) ===================== -->
-    <section class="mg" id="sequence" aria-label="Title sequence: Rahul Penugonda">
+    <!-- ===================== TITLE SEQUENCE (scroll-scrubbed, assets/js/motion.js) ===================== -->
+    <section class="mg" id="sequence" aria-label="Rahul Penugonda: AI, computer vision, cybersecurity and embedded systems">
       <div class="mg-stage">
         <div class="mg-dim"></div>
-        <div class="mg-floor" aria-hidden="true"><span></span></div>
-        <div class="mg-glow" aria-hidden="true"></div>
-        <canvas class="mg-particles" aria-hidden="true"></canvas>
-        <div class="mg-bar" aria-hidden="true"></div>
-        <div class="mg-bar" aria-hidden="true"></div>
-
-        <div class="mg-hud" aria-hidden="true">
-          <span class="mg-corner tl"></span><span class="mg-corner tr"></span>
-          <span class="mg-corner bl"></span><span class="mg-corner br"></span>
-          <span class="mg-label tl"><i class="mg-rec"></i>RP <b>/</b> TITLE SEQUENCE</span>
-          <span class="mg-label tr">1920 × 1080 <b>·</b> 24 FPS</span>
-          <span class="mg-label bl mg-tc">00:00:00:00</span>
-          <span class="mg-label br mg-fc">FRAME 000 / 120</span>
-          <div class="mg-progress"><span></span></div>
+        <canvas class="mg-back" aria-hidden="true"></canvas>
+        <div class="mg-name" aria-hidden="true">
+          <div class="mg-line mg-l1" data-text="RAHUL"></div>
+          <div class="mg-line mg-l2" data-text="PENUGONDA"></div>
         </div>
-
-        <div class="mg-center">
-          <div class="mg-name" aria-hidden="true">
-            <div class="mg-line mg-l1" data-text="RAHUL"></div>
-            <div class="mg-line mg-l2" data-text="PENUGONDA"></div>
-          </div>
-          <div class="mg-tags" aria-hidden="true">
-            <span data-text="AI ENGINEER"></span>
-            <span data-text="COMPUTER VISION"></span>
-            <span data-text="CYBERSECURITY"></span>
-            <span data-text="EMBEDDED SYSTEMS"></span>
-          </div>
-        </div>
-
-        <div class="mg-hint" aria-hidden="true"><span>SCROLL TO PLAY</span><i></i></div>
+        <canvas class="mg-front" aria-hidden="true"></canvas>
+        <p class="mg-call"><b>AI and machine learning</b><span>CTR models on 2.4M rows of real search data</span></p>
+        <p class="mg-call"><b>Computer vision</b><span>Leaf disease classified live, mid-flight</span></p>
+        <p class="mg-call"><b>Embedded systems</b><span>ESP32-CAM video with Arduino alerts</span></p>
+        <p class="mg-call"><b>Cybersecurity</b><span>Network and cloud security, EDR, Prisma AIRS</span></p>
+        <div class="mg-hint" aria-hidden="true">Keep scrolling<i></i></div>
       </div>
     </section>
 
     <!-- ===================== ABOUT ===================== -->
     <section class="section" id="about">
       <div class="container">
-        <header class="section-head">
-          <p class="eyebrow" data-reveal><span>01</span> About me</p>
+        <div class="split">
           <h2 class="section-title" data-split>Engineering where AI, security and hardware meet.</h2>
-        </header>
-
-        <div class="about-grid">
           <div class="about-copy">
-            <p data-reveal>
+            <p>
               I'm <strong>Rahul Penugonda</strong>, a B.Tech Artificial Intelligence student at
               <strong>Amrita Vishwa Vidyapeetham</strong> (2024–2028, CGPA 8.74), based in Hyderabad, India.
-              I like systems that cross boundaries — software that talks to hardware, models that run on
+              I like systems that cross boundaries: software that talks to hardware, models that run on
               robots, and products that are secure by design.
             </p>
-            <p data-reveal>
+            <p>
               My work spans <strong>AI/ML and computer vision</strong>, <strong>cybersecurity and cloud security</strong>,
               <strong>networking and Linux</strong>, <strong>embedded systems</strong> and <strong>full-stack</strong>
               development. I've simulated an autonomous drone running onboard CNN inference, built an ESP32-CAM
               face-recognition security system, repurposed a desktop into a NAS server, and shipped LLM-powered
               web apps to production.
             </p>
-            <p data-reveal>
+            <p>
               I work documentation-first: understand the problem, debug to the root cause, test iteratively,
               and leave behind something others can reproduce.
             </p>
-            <div class="interest-cloud" data-reveal>
-              <span>Robotics</span><span>Embedded Systems</span><span>Computer Vision</span><span>IoT</span>
-              <span>Computer Networks</span><span>Cybersecurity</span><span>Linux</span><span>♟ Chess</span>
-            </div>
+            <p class="about-interests"><b>Interests</b> Robotics, embedded systems, computer vision, IoT, computer networks, cybersecurity, Linux and chess.</p>
           </div>
+        </div>
 
-          <div class="focus-grid">
-            <article class="focus-card tilt" data-reveal>
-              <div class="focus-ic" data-icon="brain"></div>
-              <h3>AI & Machine Learning</h3>
-              <p>TensorFlow, PyTorch, scikit-learn, Transformers and LLM APIs — from training CNNs to evaluating models honestly.</p>
-            </article>
-            <article class="focus-card tilt" data-reveal>
-              <div class="focus-ic" data-icon="eye"></div>
-              <h3>Vision & Robotics</h3>
-              <p>OpenCV pipelines, Webots simulation, D-H kinematics and sensor-driven navigation for aerial platforms.</p>
-            </article>
-            <article class="focus-card tilt" data-reveal>
-              <div class="focus-ic" data-icon="shield"></div>
-              <h3>Cyber & Cloud Security</h3>
-              <p>Network and cloud security, EDR, security operations and Prisma AIRS — certified by Palo Alto Networks.</p>
-            </article>
-            <article class="focus-card tilt" data-reveal>
-              <div class="focus-ic" data-icon="chip"></div>
-              <h3>Embedded & Networks</h3>
-              <p>ESP32, Arduino, firmware flashing and serial debugging, plus TCP/IP, SMB and Linux administration.</p>
-            </article>
-          </div>
+        <div class="focus-grid">
+          <article>
+            <span class="focus-ic" data-icon="brain"></span>
+            <h3>AI and machine learning</h3>
+            <p>TensorFlow, PyTorch, scikit-learn, Transformers and LLM APIs, from training CNNs to evaluating models honestly.</p>
+          </article>
+          <article>
+            <span class="focus-ic" data-icon="eye"></span>
+            <h3>Vision and robotics</h3>
+            <p>OpenCV pipelines, Webots simulation, D-H kinematics and sensor-driven navigation for aerial platforms.</p>
+          </article>
+          <article>
+            <span class="focus-ic" data-icon="shield"></span>
+            <h3>Cyber and cloud security</h3>
+            <p>Network and cloud security, EDR, security operations and Prisma AIRS, certified by Palo Alto Networks.</p>
+          </article>
+          <article>
+            <span class="focus-ic" data-icon="chip"></span>
+            <h3>Embedded and networks</h3>
+            <p>ESP32, Arduino, firmware flashing and serial debugging, plus TCP/IP, SMB and Linux administration.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ===================== JOURNEY ===================== -->
-    <section class="section" id="journey">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow" data-reveal><span>02</span> Journey</p>
-          <h2 class="section-title" data-split>Experience, recognition and education.</h2>
-        </header>
-
-        <div class="journey-grid">
-          <div class="timeline" data-timeline>
-            <h3 class="col-title" data-reveal>Experience & Recognition</h3>
-            <span class="timeline-line"><span></span></span>
-
-            <article class="t-item" data-reveal>
-              <span class="t-dot"></span>
-              <div class="t-card">
-                <div class="t-meta"><span class="t-date">Jul 2026 — Present</span><span class="t-tag">Remote</span></div>
-                <h4>Machine Learning Intern</h4>
-                <p class="t-org">FlyRank AI · Machine Learning Track</p>
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section section-raised" id="journey">
+      <div class="container split">
+        <h2 class="section-title" data-split>Experience and education</h2>
+        <div>
+          <div class="entries">
+            <article class="entry">
+              <p class="entry-when">Jul 2026 to present<small>Remote</small></p>
+              <div>
+                <h3>Machine Learning Intern</h3>
+                <p class="entry-org">FlyRank AI, Machine Learning Track</p>
                 <ul>
-                  <li>Building end-to-end ML projects — preprocessing, model development, evaluation and deployment.</li>
+                  <li>Building end-to-end ML projects: preprocessing, model development, evaluation and deployment.</li>
                   <li>Capstone on Google Search ranking signals across 2.4M rows, with leakage-safe validation.</li>
                 </ul>
-                <a class="t-link" href="https://rahul9994.github.io/ML_Flyrank/" target="_blank" rel="noopener">Read the capstone report →</a>
+                <a class="link" href="https://rahul9994.github.io/ML_Flyrank/" target="_blank" rel="noopener">Read the capstone report</a>
               </div>
             </article>
-
-            <article class="t-item" data-reveal>
-              <span class="t-dot"></span>
-              <div class="t-card">
-                <div class="t-meta"><span class="t-date">May 2026</span><span class="t-tag gold">Recognition</span></div>
-                <h4>Google Student Ambassador</h4>
-                <p class="t-org">Google · Pitch Night Edition</p>
+            <article class="entry">
+              <p class="entry-when">May 2026<small>Recognition</small></p>
+              <div>
+                <h3>Google Student Ambassador</h3>
+                <p class="entry-org">Google, Pitch Night Edition</p>
                 <ul>
                   <li>Selected for the Google Student Ambassador Program 2026 and recognised at Pitch Night for creativity and innovation.</li>
                   <li>Gemini Certified University Student (valid through 2028).</li>
                 </ul>
               </div>
             </article>
-
-            <article class="t-item" data-reveal>
-              <span class="t-dot"></span>
-              <div class="t-card">
-                <div class="t-meta"><span class="t-date">Jan 2026</span><span class="t-tag">Remote</span></div>
-                <h4>Student Intern</h4>
-                <p class="t-org">ShadowFox · Technology Project Team</p>
+            <article class="entry">
+              <p class="entry-when">Jan 2026<small>Remote</small></p>
+              <div>
+                <h3>Student Intern</h3>
+                <p class="entry-org">ShadowFox, Technology Project Team</p>
                 <ul>
                   <li>Delivered ML tasks: housing-price regression, a car-price predictor and DeBERTa sentiment analysis.</li>
                   <li>Owned documentation, tool setup and technical configuration on deadline-driven deliverables.</li>
                 </ul>
-                <a class="t-link" href="https://github.com/Rahul9994/ShadowFox" target="_blank" rel="noopener">View the work →</a>
+                <a class="link" href="https://github.com/Rahul9994/ShadowFox" target="_blank" rel="noopener">View the work</a>
               </div>
             </article>
-
-            <article class="t-item" data-reveal>
-              <span class="t-dot"></span>
-              <div class="t-card">
-                <div class="t-meta"><span class="t-date">2025</span><span class="t-tag">Hackathon</span></div>
-                <h4>DriveLegal AI — 24-hour build</h4>
-                <p class="t-org">Team hackathon</p>
+            <article class="entry">
+              <p class="entry-when">2025<small>Hackathon</small></p>
+              <div>
+                <h3>DriveLegal AI, built in 24 hours</h3>
+                <p class="entry-org">Team hackathon</p>
                 <ul>
                   <li>Flask chatbot on the Indian Motor Vehicles Act with a geo-fenced region selector and challan calculator.</li>
                   <li>Integrated LLaMA 3.3 70B via OpenRouter; hardened API error handling under time pressure.</li>
@@ -380,158 +257,108 @@
             </article>
           </div>
 
-          <div class="timeline" data-timeline>
-            <h3 class="col-title" data-reveal>Education</h3>
-            <span class="timeline-line"><span></span></span>
-
-            <article class="t-item" data-reveal>
-              <span class="t-dot"></span>
-              <div class="t-card edu">
-                <div class="t-meta"><span class="t-date">2024 — 2028</span><span class="t-score">CGPA 8.74</span></div>
-                <h4>B.Tech, Artificial Intelligence</h4>
-                <p class="t-org">Amrita Vishwa Vidyapeetham</p>
-                <div class="course-chips">
-                  <span>Robotics & Kinematics</span><span>Machine Learning</span><span>DSA</span>
-                  <span>Computer Networks</span><span>Cloud Computing</span><span>Cybersecurity</span><span>DBMS</span>
-                </div>
+          <div class="entries entries-edu">
+            <article class="entry">
+              <p class="entry-when">2024 to 2028<small>CGPA 8.74</small></p>
+              <div>
+                <h3>B.Tech, Artificial Intelligence</h3>
+                <p class="entry-org">Amrita Vishwa Vidyapeetham</p>
+                <p>Robotics and kinematics, machine learning, DSA, computer networks, cloud computing, cybersecurity and DBMS.</p>
               </div>
             </article>
-
-            <article class="t-item" data-reveal>
-              <span class="t-dot"></span>
-              <div class="t-card edu">
-                <div class="t-meta"><span class="t-date">Completed 2024</span><span class="t-score">960 / 1000</span></div>
-                <h4>Intermediate — Class XII</h4>
-                <p class="t-org">Sri Chaitanya College of Education · Telangana</p>
+            <article class="entry">
+              <p class="entry-when">Completed 2024<small>960 / 1000</small></p>
+              <div>
+                <h3>Intermediate, Class XII</h3>
+                <p class="entry-org">Sri Chaitanya College of Education, Telangana</p>
               </div>
             </article>
-
-            <article class="t-item" data-reveal>
-              <span class="t-dot"></span>
-              <div class="t-card edu">
-                <div class="t-meta"><span class="t-date">Completed 2022</span><span class="t-score">CGPA 9.5</span></div>
-                <h4>Secondary School — Class X</h4>
-                <p class="t-org">New Vision School · Khammam</p>
+            <article class="entry">
+              <p class="entry-when">Completed 2022<small>CGPA 9.5</small></p>
+              <div>
+                <h3>Secondary School, Class X</h3>
+                <p class="entry-org">New Vision School, Khammam</p>
               </div>
             </article>
-
-            <div class="edu-quote" data-reveal>
-              <span class="q-mark">“</span>
-              <p>Build intelligent, secure and scalable systems — and document them so others can build on top.</p>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== FEATURED PROJECTS ===================== -->
+    <!-- ===================== PROJECTS ===================== -->
     <section class="section" id="projects">
       <div class="container">
-        <header class="section-head">
-          <p class="eyebrow" data-reveal><span>03</span> Signature builds</p>
-          <h2 class="section-title" data-split>Projects that cross the line between bits and atoms.</h2>
-        </header>
+        <h2 class="section-title" data-split>Selected projects</h2>
         <div class="featured" id="featured"></div>
       </div>
     </section>
 
-    <!-- ===================== REPOS ===================== -->
-    <section class="section" id="repos">
+    <!-- ===================== REPOSITORIES ===================== -->
+    <section class="section section-raised" id="repos">
       <div class="container">
-        <header class="section-head split-head">
-          <div>
-            <p class="eyebrow" data-reveal><span>04</span> Open source</p>
-            <h2 class="section-title" data-split>Every repository, one place.</h2>
-          </div>
-          <a class="gh-card" href="https://github.com/Rahul9994" target="_blank" rel="noopener" data-reveal>
-            <img src="assets/img/avatar.webp" alt="" width="48" height="48" loading="lazy" />
-            <span><b>@Rahul9994</b><small><span id="ghRepoCount">40</span> public repositories</small></span>
-            <svg viewBox="0 0 24 24" class="ic"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        <header class="section-head">
+          <h2 class="section-title" data-split>Every repository</h2>
+          <a class="gh-card" href="https://github.com/Rahul9994" target="_blank" rel="noopener">
+            <img src="assets/img/avatar.webp" alt="" width="44" height="44" loading="lazy" />
+            <span><b>Rahul9994 on GitHub</b><small><span data-repo-count>40</span> public repositories</small></span>
           </a>
         </header>
 
-        <div class="repo-toolbar" data-reveal>
-          <div class="filter-chips" id="repoFilters" role="tablist" aria-label="Filter repositories"></div>
+        <div class="toolbar">
+          <div class="filter-chips" id="repoFilters" role="group" aria-label="Filter repositories"></div>
           <label class="search">
-            <svg viewBox="0 0 24 24" class="ic"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            <input type="search" id="repoSearch" placeholder="Search repos, tech…" aria-label="Search repositories" />
+            <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="repoSearch" placeholder="Search name or technology" aria-label="Search repositories" />
           </label>
         </div>
 
-        <div class="repo-grid" id="repoGrid" aria-live="polite"></div>
-        <p class="repo-empty" id="repoEmpty" hidden>No repositories match that search.</p>
-        <div class="center">
-          <button class="btn btn-ghost" id="repoMore" type="button">Show all repositories</button>
-        </div>
+        <ul class="repo-list" id="repoGrid"></ul>
+        <p class="repo-empty" id="repoEmpty" role="status" hidden>No repositories match that search. Try a language or a shorter word.</p>
+        <button class="btn btn-quiet more" id="repoMore" type="button">Show all repositories</button>
       </div>
     </section>
 
     <!-- ===================== SKILLS ===================== -->
     <section class="section" id="skills">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow" data-reveal><span>05</span> Toolkit</p>
-          <h2 class="section-title" data-split>A wide stack, built hands-on.</h2>
-        </header>
-        <div class="skills-grid" id="skillsGrid"></div>
+      <div class="container split">
+        <h2 class="section-title" data-split>Skills and tools</h2>
+        <dl class="skills" id="skillsGrid"></dl>
       </div>
     </section>
 
     <!-- ===================== CERTIFICATES ===================== -->
-    <section class="section" id="certificates">
+    <section class="section section-raised" id="certificates">
       <div class="container">
-        <header class="section-head">
-          <p class="eyebrow" data-reveal><span>06</span> Credentials</p>
-          <h2 class="section-title" data-split>Certified by the companies building the future.</h2>
-        </header>
-
-        <div class="issuer-strip" data-reveal>
-          <span>AWS</span><span>Palo Alto Networks</span><span>Oracle</span><span>Google</span><span>NVIDIA</span><span>IBM</span>
-          <span>Microsoft</span><span>Anthropic</span><span>DeepLearning.AI</span><span>Kaggle</span><span>Udemy</span><span>Coursera</span><span>GeeksforGeeks</span>
+        <div class="split">
+          <h2 class="section-title" data-split>Certificates and badges</h2>
+          <p class="issuers">Issued by AWS, Palo Alto Networks, Oracle, Google, NVIDIA, IBM, Microsoft, Anthropic, DeepLearning.AI, Kaggle, Udemy, Coursera and GeeksforGeeks.</p>
         </div>
-
-        <h3 class="sub-title" data-reveal>Badges</h3>
         <div class="badge-row" id="badgeRow"></div>
-
-        <div class="cert-toolbar" data-reveal>
-          <h3 class="sub-title">Certificates <small id="certCount"></small></h3>
-          <div class="filter-chips" id="certFilters" role="tablist" aria-label="Filter certificates"></div>
+        <div class="toolbar">
+          <div class="filter-chips" id="certFilters" role="group" aria-label="Filter certificates"></div>
         </div>
         <div class="cert-grid" id="certGrid"></div>
+        <button class="btn btn-quiet more" id="certMore" type="button">Show all certificates</button>
       </div>
     </section>
 
     <!-- ===================== CONTACT ===================== -->
     <section class="section contact" id="contact">
       <div class="container">
-        <div class="contact-card" data-reveal>
-          <div class="contact-glow"></div>
-          <p class="eyebrow"><span>07</span> Contact</p>
-          <h2 class="contact-title" data-split>Let's build something <span class="grad-text">intelligent.</span></h2>
-          <p class="contact-lede">Open to internships, research collaborations and interesting problems in AI, computer vision and security. My inbox is always open.</p>
-          <div class="contact-actions">
-            <a class="btn btn-glow btn-lg magnetic" href="mailto:rockz0551@gmail.com">
-              <span data-icon="mail" class="ic-wrap"></span><span>rockz0551@gmail.com</span>
-            </a>
-            <button class="btn btn-ghost btn-lg" type="button" id="copyEmail"><span>Copy email</span></button>
+        <h2 class="contact-title" data-split>Let's build something intelligent.</h2>
+        <div class="contact-grid">
+          <div>
+            <p class="contact-lede">Open to internships, research collaborations and interesting problems in AI, computer vision and security. My inbox is always open.</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-lg" href="mailto:rockz0551@gmail.com">rockz0551@gmail.com</a>
+              <button class="btn btn-quiet btn-lg" type="button" id="copyEmail">Copy email</button>
+            </div>
           </div>
-          <div class="contact-links">
-            <a href="https://www.linkedin.com/in/rahul-penugonda-86638137a/" target="_blank" rel="noopener" class="c-link">
-              <span data-icon="linkedin" class="ic-wrap"></span>
-              <span><b>LinkedIn</b><small>rahul-penugonda</small></span>
-              <svg viewBox="0 0 24 24" class="ic arrow"><path d="M7 17 17 7M8 7h9v9"/></svg>
-            </a>
-            <a href="https://github.com/Rahul9994" target="_blank" rel="noopener" class="c-link">
-              <span data-icon="github" class="ic-wrap"></span>
-              <span><b>GitHub</b><small>@Rahul9994</small></span>
-              <svg viewBox="0 0 24 24" class="ic arrow"><path d="M7 17 17 7M8 7h9v9"/></svg>
-            </a>
-            <a href="https://pr0mptnexus.liveblog365.com" target="_blank" rel="noopener" class="c-link">
-              <span data-icon="globe" class="ic-wrap"></span>
-              <span><b>PromptNexus</b><small>pr0mptnexus.liveblog365.com</small></span>
-              <svg viewBox="0 0 24 24" class="ic arrow"><path d="M7 17 17 7M8 7h9v9"/></svg>
-            </a>
-          </div>
+          <ul class="contact-links">
+            <li><a href="https://www.linkedin.com/in/rahul-penugonda-86638137a/" target="_blank" rel="noopener"><span data-icon="linkedin"></span><b>LinkedIn</b><small>rahul-penugonda</small></a></li>
+            <li><a href="https://github.com/Rahul9994" target="_blank" rel="noopener"><span data-icon="github"></span><b>GitHub</b><small>Rahul9994</small></a></li>
+            <li><a href="https://pr0mptnexus.liveblog365.com" target="_blank" rel="noopener"><span data-icon="globe"></span><b>PromptNexus</b><small>pr0mptnexus.liveblog365.com</small></a></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -540,21 +367,12 @@
   <!-- ===================== FOOTER ===================== -->
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="logo-mark">RP</span>
-        <div>
-          <b>Rahul Penugonda</b>
-          <small>AI · Vision · Security · Embedded — Hyderabad, India</small>
-        </div>
+      <p>© <span id="year"></span> Rahul Penugonda, Hyderabad, India</p>
+      <div class="footer-actions">
+        <button type="button" class="link" id="replayIntro">Replay intro</button>
+        <a href="#home" class="link">Back to top</a>
+        <span class="footer-hint">Press <kbd>T</kbd> to switch theme</span>
       </div>
-      <div class="footer-social" data-social></div>
-      <a href="#home" class="to-top" aria-label="Back to top">
-        <svg viewBox="0 0 24 24" class="ic"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
-      </a>
-    </div>
-    <div class="container footer-base">
-      <small>© <span id="year"></span> Rahul Penugonda. Designed & built with care.</small>
-      <small class="footer-hint">Press <kbd>T</kbd> to switch theme</small>
     </div>
   </footer>
 
@@ -564,7 +382,7 @@
     <button class="lb-nav prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" class="ic"><path d="M15 6l-6 6 6 6"/></svg></button>
     <figure class="lb-figure">
       <img alt="" />
-      <figcaption><b></b><span></span><a class="lb-verify" target="_blank" rel="noopener" hidden>Verify credential ↗</a></figcaption>
+      <figcaption><b></b><span></span><a class="lb-verify" target="_blank" rel="noopener" hidden>Verify credential</a></figcaption>
     </figure>
     <button class="lb-nav next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" class="ic"><path d="M9 6l6 6-6 6"/></svg></button>
   </div>
@@ -573,6 +391,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
   <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>

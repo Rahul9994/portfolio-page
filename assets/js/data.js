@@ -14,7 +14,7 @@ window.PORTFOLIO = {
     promptnexus: "https://pr0mptnexus.liveblog365.com",
   },
 
-  /* ---------- Signature projects (big cinematic rows) ---------- */
+  /* ---------- Selected projects (the first three get the large layout) ---------- */
   featured: [
     {
       title: "Face Recognition Smart Security System",
@@ -156,7 +156,7 @@ window.PORTFOLIO = {
       desc: "Two AI Android apps: Aura talks you out of doom-scrolling and locks apps on request; Protein Pulse logs meals from plain language and coaches you.",
       tags: ["Kotlin", "Jetpack Compose", "Groq"] },
     { name: "portfolio-page", title: "This Portfolio", cat: "web", lang: "JavaScript", updated: "2026-10-19", img: "assets/img/projects/portfolio.webp",
-      desc: "The site you're on: a cinematic portfolio with a boot intro, live aurora background, orbiting skill ring and a self-updating GitHub grid.",
+      desc: "The site you're on: a drone scans the name into place, then flies a scroll-driven title sequence. Plain HTML, CSS and Canvas, with a self-updating GitHub list.",
       tags: ["HTML", "CSS", "Canvas"], live: "https://rahul9994.github.io/portfolio-page/" },
     { name: "blue-collar-finance", title: "FinCoach · Blue-Collar Finance", cat: "ai", lang: "TypeScript", updated: "2026-10-02", private: true, img: "assets/img/projects/fincoach.webp",
       desc: "Multi-agent money coach for daily-wage and gig workers: envelope budgets, income smoothing, micro-savings and a cash-flow credit score, in English, Hindi and Tamil.",
@@ -307,28 +307,27 @@ window.PORTFOLIO = {
 
   /* ---------- Skills ---------- */
   skills: [
-    { title: "Languages", sub: "Daily drivers", icon: "code", color: "var(--c1)",
+    { title: "Languages", sub: "Daily drivers",
       items: ["Python", "C / C++", "Java", "JavaScript", "TypeScript", "Kotlin", "SQL", "Bash"] },
-    { title: "AI & Machine Learning", sub: "Models & LLMs", icon: "brain", color: "var(--c2)",
+    { title: "AI & Machine Learning", sub: "Models & LLMs",
       items: ["TensorFlow", "PyTorch", "scikit-learn", "Pandas", "NumPy", "NLP", "Transformers", "CNNs", "LLM APIs", "Prompt Engineering", "pgmpy"] },
-    { title: "Vision & Robotics", sub: "Seeing & moving", icon: "eye", color: "var(--c5)",
+    { title: "Vision & Robotics", sub: "Seeing & moving",
       items: ["OpenCV", "CNN Classification", "ESP32-CAM Streams", "Webots", "D-H Parameters", "Forward Kinematics", "Autonomous Navigation"] },
-    { title: "Full-Stack & Web", sub: "Shipping products", icon: "layers", color: "var(--c3)",
-      items: ["React", "Next.js", "Vite", "Tailwind CSS", "Node.js", "Express", "FastAPI", "Flask", "PostgreSQL", "Firebase", "WebSockets · Yjs", "WebGL", "Jetpack Compose", "REST APIs"] },
-    { title: "Cloud & DevOps", sub: "Build · ship · run", icon: "cloud", color: "var(--c1)",
-      items: ["Oracle Cloud (OCI)", "AWS EC2 · S3 · IAM", "CloudWatch", "Azure", "Docker", "Git & GitHub", "GitHub Actions"] },
-    { title: "Cybersecurity", sub: "Secure by design", icon: "shield", color: "#f43f5e",
+    { title: "Full-Stack & Web", sub: "Shipping products",
+      items: ["React", "Next.js", "Vite", "Tailwind CSS", "Node.js", "Express", "FastAPI", "Flask", "PostgreSQL", "Firebase", "WebSockets (Yjs)", "WebGL", "Jetpack Compose", "REST APIs"] },
+    { title: "Cloud & DevOps", sub: "Build, ship, run",
+      items: ["Oracle Cloud (OCI)", "AWS (EC2, S3, IAM)", "CloudWatch", "Azure", "Docker", "Git & GitHub", "GitHub Actions"] },
+    { title: "Cybersecurity", sub: "Secure by design",
       items: ["Network Security", "Cloud Security", "EDR", "Security Operations", "Ethical Hacking", "Prisma AIRS", "Bettercap"] },
-    { title: "Networking & OS", sub: "Systems that connect", icon: "network", color: "var(--c4)",
+    { title: "Networking & OS", sub: "Systems that connect",
       items: ["TCP/IP", "LAN / WAN", "Routing & Switching", "Samba / SMB", "Linux (Ubuntu)", "Windows", "OpenMediaVault"] },
-    { title: "Embedded & Hardware", sub: "Bits meet atoms", icon: "chip", color: "var(--c4)",
+    { title: "Embedded & Hardware", sub: "Bits meet atoms",
       items: ["Arduino", "ESP32", "Firmware Flashing", "Serial Debugging", "Circuit Design", "WS2812B LEDs", "PC Assembly", "Multimeters"] },
-    { title: "Tools & Practice", sub: "How I work", icon: "terminal", color: "var(--c2)",
+    { title: "Tools & Practice", sub: "How I work",
       items: ["VS Code", "Jupyter", "Claude Code", "Google Colab", "DuckDB", "Agile / SDLC", "Unit Testing", "Root-cause Analysis", "Documentation-first"] },
   ],
 
-  /* Skill cards orbiting the hero photo — each card swaps to its next pair
-     while it is hidden behind the photo */
+  /* Skill captions that take turns under the hero photo */
   heroChips: [
     [
       { label: "AI & ML", skills: ["Python", "TensorFlow"] },
@@ -346,11 +345,6 @@ window.PORTFOLIO = {
       { label: "Networks", skills: ["TCP/IP", "SMB"] },
       { label: "DevOps", skills: ["Git", "Actions"] },
     ],
-  ],
-
-  marquee: [
-    ["Python", "TensorFlow", "PyTorch", "OpenCV", "React", "Firebase", "Docker", "Linux", "ESP32", "Arduino", "Webots", "Oracle Cloud", "AWS", "scikit-learn", "Flask", "Node.js", "Next.js", "Kotlin", "FastAPI"],
-    ["Computer Vision", "Cybersecurity", "Cloud Security", "LLMs", "Prompt Engineering", "Robotics", "IoT", "Networking", "EDR", "GitHub Actions", "NLP", "Transformers", "Embedded C", "DSA", "Kinematics"],
   ],
 
   badges: [
