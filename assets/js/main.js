@@ -1,6 +1,7 @@
 /* ==========================================================================
    Rahul Penugonda — Portfolio interactions
-   (the opening, hero terrain and title sequence live in motion.js)
+   (the opening, hero terrain and title sequence live in motion.js,
+   the animated project boxes in scenes.js)
    ========================================================================== */
 (function () {
   "use strict";
@@ -302,21 +303,15 @@
   /* ------------------------------------------------------------------------
      Projects: the first three lead, the rest form an index
      ------------------------------------------------------------------------ */
-  const DRONE_VISUAL = `<div class="vis vis-drone" role="img" aria-label="Illustration of a drone scanning a crop field">
-      <div class="field"></div><div class="beam"></div>
-      <svg viewBox="0 0 90 44" aria-hidden="true">
-        <path d="M14 13 36 22M76 13 54 22M36 20h18l-3 10H39zM40 30l-5 9M50 30l5 9M30 39h10M50 39h10M14 13v-3M76 13v-3"/>
-        <ellipse cx="14" cy="9" rx="13" ry="2.4"/><ellipse cx="76" cy="9" rx="13" ry="2.4"/>
-        <circle cx="45" cy="33" r="2.6" fill="#f4b352" stroke="none"/></svg>
-      <p>Ten-class leaf scan, simulated in Webots</p>
-    </div>`;
   function renderFeatured() {
     const ext = 'target="_blank" rel="noopener"';
     $("#featured").innerHTML = D.featured.map((p, i) => {
       const lead = i < 3;
       return `
       <article class="feat ${lead ? "feat-lead" : ""}">
-        <div class="feat-media">${p.img ? `<img src="${p.img}" alt="${esc(p.title)} screenshot" loading="lazy" decoding="async" />` : DRONE_VISUAL}</div>
+        <div class="feat-media"${p.img ? "" : ` role="img" aria-label="${esc(p.alt)}"`}>
+          <div class="feat-cam" data-scene="${esc(p.scene)}">${p.img ? `<img src="${p.img}" alt="${esc(p.title)} screenshot" loading="lazy" decoding="async" />` : ""}<canvas aria-hidden="true"></canvas></div>
+        </div>
         <div class="feat-body">
           <p class="feat-kicker">${esc(p.kicker.split(" · ").join(", "))}</p>
           <h3 class="feat-title">${esc(p.title)}</h3>
@@ -639,5 +634,6 @@
   initScrollUI();
   terrain = RPMotion.heroTerrain({ lite: LITE, still: reduceMotion });
   RPMotion.titleSequence({ lite: LITE, still: reduceMotion });
+  RPMotion.projects({ lite: LITE, still: reduceMotion });
   openPage();
 })();

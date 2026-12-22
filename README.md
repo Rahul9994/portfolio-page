@@ -36,7 +36,8 @@ Almost everything lives in **`assets/js/data.js`**:
 - **New certificate:** drop `name.webp` (full size) and `name_thumb.webp` (~720px wide) into `assets/img/certs/` and add `{ file: "name", ... }` to `certs`.
 - About, Experience and Contact text is in `index.html`, and so are the four callouts in the title sequence (`mg-call`).
 - Colours are CSS variables at the top of `assets/css/style.css`; the canvas graphics read the same ones.
-- All motion graphics are in `assets/js/motion.js`: `playOpening`, `heroTerrain` and `titleSequence`.
+- The opening, hero terrain and title sequence are in `assets/js/motion.js`.
+- The animated project boxes are in `assets/js/scenes.js`. A project picks its animation with `scene: "name"` in `data.js`; without one, its box still gets a moving camera.
 
 ## Preview locally
 

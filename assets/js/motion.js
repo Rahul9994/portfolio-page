@@ -737,5 +737,6 @@ window.RPMotion = (function () {
     ready.then(() => { geo = null; update(); });
   }
 
-  return { playOpening, heroTerrain, titleSequence };
+  // kit: the maths and the drone, shared with scenes.js
+  return { playOpening, heroTerrain, titleSequence, kit: { TAU, clamp, seg, lerp, out3, io3, rnd, dot, drone } };
 })();

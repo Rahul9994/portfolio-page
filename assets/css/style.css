@@ -353,8 +353,11 @@ kbd { font: inherit; font-size: 0.85em; padding: 0.05em 0.45em; border: 1px soli
 .feat { display: flex; flex-direction: column; }
 .feat-lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 4vw, 60px); align-items: center; }
 .feat-media { position: relative; aspect-ratio: 16 / 10; border-radius: 10px; overflow: hidden; background: var(--tile); box-shadow: 0 0 0 1px var(--line); }
-.feat-media img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform 0.8s var(--ease); }
-.feat:hover .feat-media img { transform: scale(1.025); }
+/* the camera: scenes.js moves this layer, with the screenshot and its canvas on it */
+.feat-cam { position: absolute; inset: 0; transform-origin: 0 0; }
+.feat-cam.is-live { will-change: transform; }
+.feat-cam img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+.feat-cam canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .feat:not(.feat-lead) .feat-body { padding-top: 22px; display: flex; flex-direction: column; flex: 1; }
 .feat-kicker { margin-bottom: 8px; font-size: 16px; color: var(--data); font-weight: 500; }
 .feat-title { font-size: 24px; font-weight: 650; font-stretch: 108%; letter-spacing: -0.01em; margin-bottom: 12px; }
@@ -367,13 +370,6 @@ kbd { font: inherit; font-size: 0.85em; padding: 0.05em 0.45em; border: 1px soli
 .feat-tags { font-size: 15.5px; margin-bottom: 20px; }
 .feat-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: auto; }
 .feat-private { display: inline-flex; align-items: center; gap: 7px; font-size: 15.5px; color: var(--muted); }
-
-/* drawn visual: the drone project has no screenshot */
-.vis { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(120% 90% at 50% 115%, #1c5a45, transparent 62%), #081d1b; }
-.vis-drone .field { position: absolute; inset: -20% -10% -10%; background-image: radial-gradient(circle, rgba(110, 200, 150, 0.6) 2.2px, transparent 3.2px); background-size: 34px 34px; transform: perspective(600px) rotateX(58deg); }
-.vis-drone .beam { position: absolute; left: 50%; top: 30%; width: 40%; height: 62%; transform: translateX(-50%); background: linear-gradient(rgba(244, 179, 82, 0.45), transparent); clip-path: polygon(47% 0, 53% 0, 100% 100%, 0 100%); }
-.vis-drone svg { position: absolute; left: 50%; top: 16%; width: 150px; transform: translateX(-50%); fill: none; stroke: #eaf1ef; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.vis-drone p { position: absolute; left: 20px; bottom: 16px; margin: 0; font-size: 16px; color: #eaf1ef; }
 
 /* ==========================================================================
    REPOSITORIES

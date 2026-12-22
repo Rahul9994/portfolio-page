@@ -14,7 +14,9 @@ window.PORTFOLIO = {
     promptnexus: "https://pr0mptnexus.liveblog365.com",
   },
 
-  /* ---------- Selected projects (the first three get the large layout) ---------- */
+  /* ---------- Selected projects (the first three get the large layout) ----------
+     scene: the animation played over the image, from scenes.js. Without one the box
+     still gets a moving camera. */
   featured: [
     {
       title: "Face Recognition Smart Security System",
@@ -23,6 +25,7 @@ window.PORTFOLIO = {
       metrics: [["95%+", "accuracy"], ["~47", "FPS"], ["UART", "Arduino alerts"]],
       tags: ["Python", "OpenCV", "TensorFlow", "ESP32-CAM", "Arduino", "SMTP"],
       img: "assets/img/projects/face_live.webp",
+      scene: "face",
       repo: "Face-Recognition-Based-Smart-Security-System",
     },
     {
@@ -32,6 +35,7 @@ window.PORTFOLIO = {
       metrics: [["503", "original questions"], ["8", "game modes"], ["19", "CS subjects"]],
       tags: ["Next.js 16", "TypeScript", "WebGL / GLSL", "Supabase", "Vitest", "Playwright"],
       img: "assets/img/projects/interview_arena.webp",
+      scene: "interview",
       repo: "Interview_arena",
       private: true,
     },
@@ -42,6 +46,7 @@ window.PORTFOLIO = {
       metrics: [["CRDT", "conflict-free sync"], ["20+", "languages"], ["3", "access roles"]],
       tags: ["React 19", "Monaco", "Yjs", "Node.js", "WebSockets", "PostgreSQL"],
       img: "assets/img/projects/devsync.webp",
+      scene: "devsync",
       repo: "DEV-sync",
       live: "https://dev-sync-gkrg.onrender.com",
       private: true,
@@ -52,7 +57,8 @@ window.PORTFOLIO = {
       desc: "A Mavic 2 Pro–style quadcopter simulated in Webots patrols waypoints using IMU, GPS and gyro feedback, while its onboard camera streams frames into a custom CNN that classifies tomato-leaf disease live, mid-flight.",
       metrics: [["10", "disease classes"], ["IMU+GPS", "navigation"], ["Live", "onboard inference"]],
       tags: ["Webots", "TensorFlow/Keras", "CNN", "OpenCV", "PlantVillage"],
-      visual: "drone",
+      scene: "drone",
+      alt: "Illustration of a drone scanning rows of tomato plants for disease",
       repo: "Robotics-Leaf-Disease-Detection-",
     },
     {
@@ -62,6 +68,7 @@ window.PORTFOLIO = {
       metrics: [["2", "AI apps"], ["144 Hz", "fluid motion"], ["0", "janky frames"]],
       tags: ["Kotlin", "Jetpack Compose", "Material 3", "Groq", "OpenRouter", "Accessibility API"],
       img: "assets/img/projects/android_apps.webp",
+      scene: "android",
       repo: "Android-apps",
     },
     {
@@ -71,6 +78,7 @@ window.PORTFOLIO = {
       metrics: [["3D", "note galaxy"], ["Voice", "in & out"], ["Free", "LLM stack"]],
       tags: ["Python", "Groq", "OpenRouter", "Web Speech", "3D"],
       img: "assets/img/projects/jarvis.webp",
+      scene: "jarvis",
       repo: "Vibing-projects",
       live: "https://rahul9994.github.io/Vibing-projects/jarvis/",
     },
@@ -81,6 +89,7 @@ window.PORTFOLIO = {
       metrics: [["495", "A2Z sheet items"], ["37", "live AI/ML labs"], ["170", "interview FAQs"]],
       tags: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "KaTeX", "GitHub Actions"],
       img: "assets/img/projects/rapid_reference.webp",
+      scene: "rapid",
       repo: "Rapid-Reference",
       live: "https://rahul9994.github.io/Rapid-Reference/",
     },
@@ -91,6 +100,7 @@ window.PORTFOLIO = {
       metrics: [["Parallel", "evaluation"], ["Live", "model discovery"], ["Charts", "& rankings"]],
       tags: ["React", "Vite", "Node.js", "Express", "OpenRouter"],
       img: "assets/img/projects/llm_eval.webp",
+      scene: "llm",
       repo: "LLM_Evaluator",
     },
     {
@@ -100,6 +110,7 @@ window.PORTFOLIO = {
       metrics: [["50+", "curated prompts"], ["Solo", "end-to-end"], ["Live", "in production"]],
       tags: ["JavaScript", "Firebase", "OpenRouter", "Next.js", "GitHub Actions"],
       img: "assets/img/projects/promptnexus_live.webp",
+      scene: "prompts",
       repo: "pr0mptnexus",
       live: "https://pr0mptnexus.liveblog365.com",
     },
@@ -110,6 +121,7 @@ window.PORTFOLIO = {
       metrics: [["2.4M", "rows analysed"], ["GBM", "vs. baselines"], ["Leak-free", "validation"]],
       tags: ["Python", "scikit-learn", "DuckDB", "Pandas", "Jupyter"],
       img: "assets/img/projects/flyrank.webp",
+      scene: "search",
       repo: "ML_Flyrank",
       live: "https://rahul9994.github.io/ML_Flyrank/",
     },
@@ -120,6 +132,7 @@ window.PORTFOLIO = {
       metrics: [["Auto", "model selection"], ["WebGL2", "hero film"], ["Instant", "MCQ papers"]],
       tags: ["React 19", "Vite", "Tailwind CSS", "WebGL2", "Express", "Groq"],
       img: "assets/img/projects/qpg.webp",
+      scene: "film",
       repo: "QPG-Question_Paper_Generator-",
       live: "https://qpg-questionpapergenerator.vercel.app",
     },
