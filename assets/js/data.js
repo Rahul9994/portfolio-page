@@ -288,7 +288,7 @@ window.PORTFOLIO = {
     { file: "google_02", title: "Gemini Certified Student — University", issuer: "Google for Education", date: "Oct 2025", cat: "ai", featured: true },
     { file: "nvidia_01", title: "Introduction to Transformer-Based NLP", issuer: "NVIDIA", date: "Sep 2025", cat: "ai", featured: true },
     { file: "anthropic_01", title: "Claude Code 101", issuer: "Anthropic", date: "2026", cat: "ai" },
-    { file: "google_01", title: "Pitch Night Edition — Student Ambassador", issuer: "Google", date: "May 2026", cat: "more", featured: true },
+    { file: "google_01", title: "Pitch Night Edition — Certificate of Participation", issuer: "Google", date: "May 2026", cat: "more", featured: true },
     { file: "coursera_03", title: "AI For Everyone — Andrew Ng", issuer: "DeepLearning.AI", date: "Aug 2025", cat: "ai",
       verify: "https://coursera.org/verify/EM27HWL9S22G" },
     { file: "ibm_04", title: "Getting Started with Artificial Intelligence", issuer: "IBM SkillsBuild", date: "May 2026", cat: "ai" },
